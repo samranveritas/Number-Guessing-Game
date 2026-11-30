@@ -9,7 +9,7 @@
 html,
 body {
   font-family: "Roboto", sans-serif;
-  font-size: 140%;
+  font-size: 120%;
 }
 
 main {
@@ -72,11 +72,38 @@ input[type="submit"] {
 }
 
 input[type="submit"]:active,
-input[type="submit"]:active + .result {
+input[type="submit"]:active+.result {
   transform: scale(0.8);
 }
 
+.num-guessing-game-copyright {
+  margin-top: 28px;
+  padding: 18px 12px 4px;
+  border-top: 1px solid #dee2e6;
+  text-align: center;
+}
+
+.num-guessing-game-copyright p {
+  margin: 0;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.num-guessing-game-copyright a {
+  color: blue;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.num-guessing-game-copyright a:hover {
+  color: #146c43;
+  text-decoration: underline;
+}
+
 @media (max-width: 450px) and (orientation: portrait) {
+
   html,
   body {
     font-size: 80%;
